@@ -43,6 +43,7 @@ L'objectif est d'abord d'aider les communautés à but non lucratif, et de relay
 - [MTG:Toulouse](https://www.meetup.com/mtg-toulouse/)
 - [MUG Toulouse](https://www.meetup.com/mug-toulouse-mobile-user-group/)
 - [Occitanie Open Source](https://occos-cluster.com/)
+- [OpenStreetMap Toulouse](https://www.openstreetmap.org/)
 - [Postgres Toulouse](https://www.meetup.com/postgres-toulouse)
 - [Python Toulouse](https://www.meetup.com/python-toulouse/)
 - [Rust Toulouse](https://www.meetup.com/fr-FR/rust-community-toulouse/)
