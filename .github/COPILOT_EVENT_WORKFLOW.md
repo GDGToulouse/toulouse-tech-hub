@@ -41,6 +41,7 @@ Mapper le nom de communauté vers son slug en consultant `_groups/` :
 | MTG:Toulouse | mtg |
 | MUG Toulouse | mug-toulouse |
 | Occitanie Open Source | occitanie-open-source |
+| OpenStreetMap Toulouse | osm |
 | Postgres Toulouse | postgres |
 | Python Toulouse | python |
 | Rust Toulouse | rust |
